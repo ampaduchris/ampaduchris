@@ -1,22 +1,20 @@
-## Chris Nana Ampadu
+<a href="https://ampaduchris.github.io">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="img/hero-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="img/hero-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="img/hero-dark.svg">
+    <img alt="Chris Nana Ampadu. Agents write the code. I decide what would prove it wrong. A circular chart shows every logged agent session, with a dot for each check that is not verified." src="img/hero-light.svg" width="100%">
+  </picture>
+</a>
 
-I direct coding agents to build software. I write the specification, decide what evidence would prove the work wrong, and accept nothing without that evidence. I do not write the code by hand. Since November 2026 I approve and merge every pull request myself.
+I direct coding agents to build software. I write the specification, set the evidence that would prove the work wrong, and accept nothing without it. I do not write the code by hand. Since November 2026 I approve and merge every pull request myself.
 
-Start with the site: **[ampaduchris.github.io](https://ampaduchris.github.io)**. Its numbers are computed from public build logs and pull requests.
+**[See the site](https://ampaduchris.github.io)** · [How I work](https://ampaduchris.github.io/method/) · [What failed, and why](https://ampaduchris.github.io/notes/) · [LinkedIn](https://www.linkedin.com/in/chris-nana-ampadu/)
 
-### Try it in the browser
+### Try one
 
-- **[case-academy](https://github.com/ampaduchris/case-academy)**: case interview practice with rubric scoring. Every score shows the words that produced it. [Open the app](https://ampaduchris.github.io/case-academy/).
-- **[pasteproof](https://github.com/ampaduchris/pasteproof)**: a Claude skill that builds PowerPoint decks whose shapes are made to keep their look when pasted into a blank file. Not yet verified in PowerPoint itself. [See all 44 slide types](https://ampaduchris.github.io/pasteproof/).
+<a href="https://ampaduchris.github.io/case-academy/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/case-academy-dark.svg"><img alt="case-academy: practise case interviews and see the words behind every score. Open the app." src="img/case-academy-light.svg" width="272"></picture></a> <a href="https://ampaduchris.github.io/pasteproof/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/pasteproof-dark.svg"><img alt="pasteproof: PowerPoint decks built to keep their look when you paste them. See 44 slide types." src="img/pasteproof-light.svg" width="272"></picture></a> <a href="https://github.com/ampaduchris/inkproof#demo"><picture><source media="(prefers-color-scheme: dark)" srcset="img/inkproof-dark.svg"><img alt="inkproof: removes words from a PDF, then proves they are gone. Watch the demo." src="img/inkproof-light.svg" width="272"></picture></a>
 
-### Tools
+Want the method instead? Start with **[direct-and-approve](https://github.com/ampaduchris/direct-and-approve)**: the procedure, its checks, and one real session from instruction to merge.
 
-- **[inkproof](https://github.com/ampaduchris/inkproof)**: removes words from a PDF (Portable Document Format) file, then re-reads the result to prove they are gone from the text layer.
-- **[german-b1-tutor](https://github.com/ampaduchris/german-b1-tutor)**: a writing tutor for the Goethe-Zertifikat B1 German exam. About two thirds of its behaviour is plain Python with no model call.
-
-### Method
-
-- **[direct-and-approve](https://github.com/ampaduchris/direct-and-approve)**: the procedure I use to direct an agent, the scripts that check it, and one real session traced from instruction to merge.
-- **[prompts-on-trial](https://github.com/ampaduchris/prompts-on-trial)**: three prompts, each with checks that are proved able to fail. No model has been run on them yet.
-
-Each project carries a build log and a list of what is still not verified.
+<sub>Every project says what is still not verified. inkproof checks the text layer, not images. pasteproof is not yet verified in PowerPoint itself. The images are drawn from public build logs by <a href="scripts/build.py">one script</a>.</sub>
