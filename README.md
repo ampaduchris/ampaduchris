@@ -7,7 +7,9 @@
   </picture>
 </a>
 
-I direct coding agents to build software. I write the specification, set the evidence that would prove the work wrong, and accept nothing without it. I do not write the code by hand. Since November 2026 I approve and merge every pull request myself.
+I'm Chris, a consultant based in Europe. I direct coding agents to build software: I write the specification, set the evidence that would prove it wrong, and approve every change. I do not write the code by hand.
+
+New here? Open case-academy, a live app. Then read how I work.
 
 **[See the site](https://ampaduchris.github.io)** · [How I work](https://ampaduchris.github.io/method/) · [What failed, and why](https://ampaduchris.github.io/notes/) · [LinkedIn](https://www.linkedin.com/in/chris-nana-ampadu/)
 
