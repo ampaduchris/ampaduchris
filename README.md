@@ -7,11 +7,11 @@
   </picture>
 </a>
 
-I'm Chris, a consultant based in Europe. I direct coding agents to build software: I write the specification, set the evidence that would prove it wrong, and approve every change. I do not write the code by hand.
+I'm Chris, a tech strategy consultant based in Europe. I direct coding agents to build software: I write the specification and set the evidence that would prove it wrong. I do not write the code by hand. Since November 2026 I approve and merge every change myself.
 
-New here? Open case-academy, a live app. Then read how I work.
+New here? [Open case-academy](https://ampaduchris.github.io/case-academy/), a live app. Then read [how I work](https://ampaduchris.github.io/method/).
 
-**[See the site](https://ampaduchris.github.io)** · [How I work](https://ampaduchris.github.io/method/) · [What failed, and why](https://ampaduchris.github.io/notes/) · [LinkedIn](https://www.linkedin.com/in/chris-nana-ampadu/)
+**[See the site](https://ampaduchris.github.io)** · [What failed, and why](https://ampaduchris.github.io/notes/) · [LinkedIn](https://www.linkedin.com/in/chris-nana-ampadu/)
 
 ### Try one
 
